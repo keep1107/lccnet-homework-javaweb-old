@@ -1,0 +1,96 @@
+05-Oct-2025 20:43:03.517 信息 [main] org.apache.catalina.startup.VersionLoggerListener.log Server.服务器版本: Apache Tomcat/11.0.11
+05-Oct-2025 20:43:03.522 信息 [main] org.apache.catalina.startup.VersionLoggerListener.log 服务器构建:        Sep 1 2025 10:24:44 UTC
+05-Oct-2025 20:43:03.523 信息 [main] org.apache.catalina.startup.VersionLoggerListener.log 服务器版本号:      11.0.11.0
+05-Oct-2025 20:43:03.523 信息 [main] org.apache.catalina.startup.VersionLoggerListener.log 操作系统名称:      Windows 11
+05-Oct-2025 20:43:03.523 信息 [main] org.apache.catalina.startup.VersionLoggerListener.log OS.版本:           10.0
+05-Oct-2025 20:43:03.523 信息 [main] org.apache.catalina.startup.VersionLoggerListener.log 架构:              amd64
+05-Oct-2025 20:43:03.523 信息 [main] org.apache.catalina.startup.VersionLoggerListener.log Java 环境变量:     C:\Program Files\Java\jdk-21
+05-Oct-2025 20:43:03.523 信息 [main] org.apache.catalina.startup.VersionLoggerListener.log Java虚拟机版本:    21.0.8+12-LTS-250
+05-Oct-2025 20:43:03.523 信息 [main] org.apache.catalina.startup.VersionLoggerListener.log JVM.供应商:        Oracle Corporation
+05-Oct-2025 20:43:03.525 信息 [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:     C:\Homework_web\apache-tomcat-11.0.11
+05-Oct-2025 20:43:03.525 信息 [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:     C:\Homework_web\apache-tomcat-11.0.11
+05-Oct-2025 20:43:03.534 信息 [main] org.apache.catalina.startup.VersionLoggerListener.log 命令行参数：       -Djava.util.logging.config.file=C:\Homework_web\apache-tomcat-11.0.11\conf\logging.properties
+05-Oct-2025 20:43:03.534 信息 [main] org.apache.catalina.startup.VersionLoggerListener.log 命令行参数：       -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+05-Oct-2025 20:43:03.534 信息 [main] org.apache.catalina.startup.VersionLoggerListener.log 命令行参数：       -Djdk.tls.ephemeralDHKeySize=2048
+05-Oct-2025 20:43:03.534 信息 [main] org.apache.catalina.startup.VersionLoggerListener.log 命令行参数：       --add-opens=java.base/java.lang=ALL-UNNAMED
+05-Oct-2025 20:43:03.534 信息 [main] org.apache.catalina.startup.VersionLoggerListener.log 命令行参数：       --add-opens=java.base/java.lang.reflect=ALL-UNNAMED
+05-Oct-2025 20:43:03.534 信息 [main] org.apache.catalina.startup.VersionLoggerListener.log 命令行参数：       --add-opens=java.base/java.io=ALL-UNNAMED
+05-Oct-2025 20:43:03.535 信息 [main] org.apache.catalina.startup.VersionLoggerListener.log 命令行参数：       --add-opens=java.base/java.util=ALL-UNNAMED
+05-Oct-2025 20:43:03.535 信息 [main] org.apache.catalina.startup.VersionLoggerListener.log 命令行参数：       --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+05-Oct-2025 20:43:03.535 信息 [main] org.apache.catalina.startup.VersionLoggerListener.log 命令行参数：       --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+05-Oct-2025 20:43:03.535 信息 [main] org.apache.catalina.startup.VersionLoggerListener.log 命令行参数：       --enable-native-access=ALL-UNNAMED
+05-Oct-2025 20:43:03.535 信息 [main] org.apache.catalina.startup.VersionLoggerListener.log 命令行参数：       -Dcatalina.base=C:\Homework_web\apache-tomcat-11.0.11
+05-Oct-2025 20:43:03.536 信息 [main] org.apache.catalina.startup.VersionLoggerListener.log 命令行参数：       -Dcatalina.home=C:\Homework_web\apache-tomcat-11.0.11
+05-Oct-2025 20:43:03.536 信息 [main] org.apache.catalina.startup.VersionLoggerListener.log 命令行参数：       -Djava.io.tmpdir=C:\Homework_web\apache-tomcat-11.0.11\temp
+05-Oct-2025 20:43:03.593 信息 [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent 使用APR版本[1.7.6]加载了基于APR的Apache Tomcat本机库[2.0.9]。
+05-Oct-2025 20:43:03.601 信息 [main] org.apache.catalina.core.AprLifecycleListener.initializeSSL OpenSSL成功初始化 [OpenSSL 3.5.0 8 Apr 2025]
+05-Oct-2025 20:43:03.850 信息 [main] org.apache.coyote.AbstractProtocol.init 初始化协议处理器 ["http-nio-8080"]
+05-Oct-2025 20:43:03.874 信息 [main] org.apache.catalina.startup.Catalina.load 服务器在[527]毫秒内初始化
+05-Oct-2025 20:43:03.933 信息 [main] org.apache.catalina.core.StandardService.startInternal 正在启动服务[Catalina]
+05-Oct-2025 20:43:03.934 信息 [main] org.apache.catalina.core.StandardEngine.startInternal 正在启动 Servlet 引擎：[Apache Tomcat/11.0.11]
+05-Oct-2025 20:43:03.944 信息 [main] org.apache.catalina.startup.HostConfig.deployDirectory 把web 应用程序部署到目录 [C:\Homework_web\apache-tomcat-11.0.11\webapps\Board]
+05-Oct-2025 20:43:04.216 信息 [main] org.apache.catalina.startup.HostConfig.deployDirectory Web应用程序目录[C:\Homework_web\apache-tomcat-11.0.11\webapps\Board]的部署已在[269]毫秒内完成
+05-Oct-2025 20:43:04.217 信息 [main] org.apache.catalina.startup.HostConfig.deployDirectory 把web 应用程序部署到目录 [C:\Homework_web\apache-tomcat-11.0.11\webapps\docs]
+05-Oct-2025 20:43:04.246 信息 [main] org.apache.catalina.startup.HostConfig.deployDirectory Web应用程序目录[C:\Homework_web\apache-tomcat-11.0.11\webapps\docs]的部署已在[29]毫秒内完成
+05-Oct-2025 20:43:04.247 信息 [main] org.apache.catalina.startup.HostConfig.deployDirectory 把web 应用程序部署到目录 [C:\Homework_web\apache-tomcat-11.0.11\webapps\examples]
+05-Oct-2025 20:43:04.526 信息 [main] org.apache.catalina.startup.HostConfig.deployDirectory Web应用程序目录[C:\Homework_web\apache-tomcat-11.0.11\webapps\examples]的部署已在[278]毫秒内完成
+05-Oct-2025 20:43:04.526 信息 [main] org.apache.catalina.startup.HostConfig.deployDirectory 把web 应用程序部署到目录 [C:\Homework_web\apache-tomcat-11.0.11\webapps\host-manager]
+05-Oct-2025 20:43:04.553 信息 [main] org.apache.catalina.startup.HostConfig.deployDirectory Web应用程序目录[C:\Homework_web\apache-tomcat-11.0.11\webapps\host-manager]的部署已在[27]毫秒内完成
+05-Oct-2025 20:43:04.554 信息 [main] org.apache.catalina.startup.HostConfig.deployDirectory 把web 应用程序部署到目录 [C:\Homework_web\apache-tomcat-11.0.11\webapps\manager]
+05-Oct-2025 20:43:04.577 信息 [main] org.apache.catalina.startup.HostConfig.deployDirectory Web应用程序目录[C:\Homework_web\apache-tomcat-11.0.11\webapps\manager]的部署已在[23]毫秒内完成
+05-Oct-2025 20:43:04.577 信息 [main] org.apache.catalina.startup.HostConfig.deployDirectory 把web 应用程序部署到目录 [C:\Homework_web\apache-tomcat-11.0.11\webapps\ROOT]
+05-Oct-2025 20:43:04.597 信息 [main] org.apache.catalina.startup.HostConfig.deployDirectory Web应用程序目录[C:\Homework_web\apache-tomcat-11.0.11\webapps\ROOT]的部署已在[20]毫秒内完成
+05-Oct-2025 20:43:04.603 信息 [main] org.apache.coyote.AbstractProtocol.start 开始协议处理句柄["http-nio-8080"]
+05-Oct-2025 20:43:04.628 信息 [main] org.apache.catalina.startup.Catalina.start [752]毫秒后服务器启动
+05-Oct-2025 20:49:46.282 信息 [Thread-1] org.apache.coyote.AbstractProtocol.pause 暂停ProtocolHandler["http-nio-8080"]
+05-Oct-2025 20:49:46.297 信息 [Thread-1] org.apache.catalina.core.StandardService.stopInternal 正在停止服务[Catalina]
+05-Oct-2025 20:49:46.336 信息 [Thread-1] org.apache.coyote.AbstractProtocol.stop 正在停止ProtocolHandler ["http-nio-8080"]
+05-Oct-2025 20:49:46.348 信息 [Thread-1] org.apache.coyote.AbstractProtocol.destroy 正在销毁协议处理器 ["http-nio-8080"]
+05-Oct-2025 20:50:03.942 信息 [main] org.apache.catalina.startup.VersionLoggerListener.log Server.服务器版本: Apache Tomcat/11.0.11
+05-Oct-2025 20:50:03.947 信息 [main] org.apache.catalina.startup.VersionLoggerListener.log 服务器构建:        Sep 1 2025 10:24:44 UTC
+05-Oct-2025 20:50:03.948 信息 [main] org.apache.catalina.startup.VersionLoggerListener.log 服务器版本号:      11.0.11.0
+05-Oct-2025 20:50:03.948 信息 [main] org.apache.catalina.startup.VersionLoggerListener.log 操作系统名称:      Windows 11
+05-Oct-2025 20:50:03.948 信息 [main] org.apache.catalina.startup.VersionLoggerListener.log OS.版本:           10.0
+05-Oct-2025 20:50:03.949 信息 [main] org.apache.catalina.startup.VersionLoggerListener.log 架构:              amd64
+05-Oct-2025 20:50:03.949 信息 [main] org.apache.catalina.startup.VersionLoggerListener.log Java 环境变量:     C:\Program Files\Java\jdk-21
+05-Oct-2025 20:50:03.949 信息 [main] org.apache.catalina.startup.VersionLoggerListener.log Java虚拟机版本:    21.0.8+12-LTS-250
+05-Oct-2025 20:50:03.950 信息 [main] org.apache.catalina.startup.VersionLoggerListener.log JVM.供应商:        Oracle Corporation
+05-Oct-2025 20:50:03.950 信息 [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:     C:\Homework_web\apache-tomcat-11.0.11
+05-Oct-2025 20:50:03.950 信息 [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:     C:\Homework_web\apache-tomcat-11.0.11
+05-Oct-2025 20:50:03.959 信息 [main] org.apache.catalina.startup.VersionLoggerListener.log 命令行参数：       -Djava.util.logging.config.file=C:\Homework_web\apache-tomcat-11.0.11\conf\logging.properties
+05-Oct-2025 20:50:03.959 信息 [main] org.apache.catalina.startup.VersionLoggerListener.log 命令行参数：       -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+05-Oct-2025 20:50:03.959 信息 [main] org.apache.catalina.startup.VersionLoggerListener.log 命令行参数：       -Djdk.tls.ephemeralDHKeySize=2048
+05-Oct-2025 20:50:03.960 信息 [main] org.apache.catalina.startup.VersionLoggerListener.log 命令行参数：       --add-opens=java.base/java.lang=ALL-UNNAMED
+05-Oct-2025 20:50:03.960 信息 [main] org.apache.catalina.startup.VersionLoggerListener.log 命令行参数：       --add-opens=java.base/java.lang.reflect=ALL-UNNAMED
+05-Oct-2025 20:50:03.960 信息 [main] org.apache.catalina.startup.VersionLoggerListener.log 命令行参数：       --add-opens=java.base/java.io=ALL-UNNAMED
+05-Oct-2025 20:50:03.960 信息 [main] org.apache.catalina.startup.VersionLoggerListener.log 命令行参数：       --add-opens=java.base/java.util=ALL-UNNAMED
+05-Oct-2025 20:50:03.960 信息 [main] org.apache.catalina.startup.VersionLoggerListener.log 命令行参数：       --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+05-Oct-2025 20:50:03.961 信息 [main] org.apache.catalina.startup.VersionLoggerListener.log 命令行参数：       --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+05-Oct-2025 20:50:03.961 信息 [main] org.apache.catalina.startup.VersionLoggerListener.log 命令行参数：       --enable-native-access=ALL-UNNAMED
+05-Oct-2025 20:50:03.961 信息 [main] org.apache.catalina.startup.VersionLoggerListener.log 命令行参数：       -Dcatalina.base=C:\Homework_web\apache-tomcat-11.0.11
+05-Oct-2025 20:50:03.961 信息 [main] org.apache.catalina.startup.VersionLoggerListener.log 命令行参数：       -Dcatalina.home=C:\Homework_web\apache-tomcat-11.0.11
+05-Oct-2025 20:50:03.961 信息 [main] org.apache.catalina.startup.VersionLoggerListener.log 命令行参数：       -Djava.io.tmpdir=C:\Homework_web\apache-tomcat-11.0.11\temp
+05-Oct-2025 20:50:03.964 信息 [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent 使用APR版本[1.7.6]加载了基于APR的Apache Tomcat本机库[2.0.9]。
+05-Oct-2025 20:50:03.968 信息 [main] org.apache.catalina.core.AprLifecycleListener.initializeSSL OpenSSL成功初始化 [OpenSSL 3.5.0 8 Apr 2025]
+05-Oct-2025 20:50:04.201 信息 [main] org.apache.coyote.AbstractProtocol.init 初始化协议处理器 ["http-nio-8080"]
+05-Oct-2025 20:50:04.225 信息 [main] org.apache.catalina.startup.Catalina.load 服务器在[446]毫秒内初始化
+05-Oct-2025 20:50:04.293 信息 [main] org.apache.catalina.core.StandardService.startInternal 正在启动服务[Catalina]
+05-Oct-2025 20:50:04.294 信息 [main] org.apache.catalina.core.StandardEngine.startInternal 正在启动 Servlet 引擎：[Apache Tomcat/11.0.11]
+05-Oct-2025 20:50:04.303 信息 [main] org.apache.catalina.startup.HostConfig.deployDirectory 把web 应用程序部署到目录 [C:\Homework_web\apache-tomcat-11.0.11\webapps\Board]
+05-Oct-2025 20:50:04.599 信息 [main] org.apache.catalina.startup.HostConfig.deployDirectory Web应用程序目录[C:\Homework_web\apache-tomcat-11.0.11\webapps\Board]的部署已在[293]毫秒内完成
+05-Oct-2025 20:50:04.599 信息 [main] org.apache.catalina.startup.HostConfig.deployDirectory 把web 应用程序部署到目录 [C:\Homework_web\apache-tomcat-11.0.11\webapps\docs]
+05-Oct-2025 20:50:04.628 信息 [main] org.apache.catalina.startup.HostConfig.deployDirectory Web应用程序目录[C:\Homework_web\apache-tomcat-11.0.11\webapps\docs]的部署已在[28]毫秒内完成
+05-Oct-2025 20:50:04.628 信息 [main] org.apache.catalina.startup.HostConfig.deployDirectory 把web 应用程序部署到目录 [C:\Homework_web\apache-tomcat-11.0.11\webapps\examples]
+05-Oct-2025 20:50:04.922 信息 [main] org.apache.catalina.startup.HostConfig.deployDirectory Web应用程序目录[C:\Homework_web\apache-tomcat-11.0.11\webapps\examples]的部署已在[294]毫秒内完成
+05-Oct-2025 20:50:04.922 信息 [main] org.apache.catalina.startup.HostConfig.deployDirectory 把web 应用程序部署到目录 [C:\Homework_web\apache-tomcat-11.0.11\webapps\host-manager]
+05-Oct-2025 20:50:04.950 信息 [main] org.apache.catalina.startup.HostConfig.deployDirectory Web应用程序目录[C:\Homework_web\apache-tomcat-11.0.11\webapps\host-manager]的部署已在[28]毫秒内完成
+05-Oct-2025 20:50:04.951 信息 [main] org.apache.catalina.startup.HostConfig.deployDirectory 把web 应用程序部署到目录 [C:\Homework_web\apache-tomcat-11.0.11\webapps\manager]
+05-Oct-2025 20:50:04.977 信息 [main] org.apache.catalina.startup.HostConfig.deployDirectory Web应用程序目录[C:\Homework_web\apache-tomcat-11.0.11\webapps\manager]的部署已在[26]毫秒内完成
+05-Oct-2025 20:50:04.977 信息 [main] org.apache.catalina.startup.HostConfig.deployDirectory 把web 应用程序部署到目录 [C:\Homework_web\apache-tomcat-11.0.11\webapps\ROOT]
+05-Oct-2025 20:50:04.996 信息 [main] org.apache.catalina.startup.HostConfig.deployDirectory Web应用程序目录[C:\Homework_web\apache-tomcat-11.0.11\webapps\ROOT]的部署已在[19]毫秒内完成
+05-Oct-2025 20:50:05.004 信息 [main] org.apache.coyote.AbstractProtocol.start 开始协议处理句柄["http-nio-8080"]
+05-Oct-2025 20:50:05.027 信息 [main] org.apache.catalina.startup.Catalina.start [799]毫秒后服务器启动
+05-Oct-2025 21:12:47.122 信息 [Thread-1] org.apache.coyote.AbstractProtocol.pause 暂停ProtocolHandler["http-nio-8080"]
+05-Oct-2025 21:12:47.135 信息 [Thread-1] org.apache.catalina.core.StandardService.stopInternal 正在停止服务[Catalina]
+05-Oct-2025 21:12:47.179 信息 [Thread-1] org.apache.coyote.AbstractProtocol.stop 正在停止ProtocolHandler ["http-nio-8080"]
+05-Oct-2025 21:12:47.195 信息 [Thread-1] org.apache.coyote.AbstractProtocol.destroy 正在销毁协议处理器 ["http-nio-8080"]

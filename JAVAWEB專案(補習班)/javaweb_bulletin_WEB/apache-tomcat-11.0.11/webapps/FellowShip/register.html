@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <title>會員註冊</title>
+</head>
+<body>
+  <h2>會員註冊</h2>
+  <form action="register" method="post" accept-charset="UTF-8">
+    <label>輸入姓名</label>
+         <input type="text" name="yourname"
+                        required
+                        pattern="^[\u4e00-\u9fa5a-zA-z]+$"
+                        title="請輸入中文/英文姓名">
+        <br><br>
+     <label>選擇性別</label>
+         <input type="radio" name="gender" value="男">
+        <label >男</label>
+         <input type="radio" name="gender" value="女">
+         <label >女</label>
+        <br><br>
+    <label>輸入帳號：</label>
+          <input type="text" name="username" 
+               required
+               pattern="[A-Z][A-Za-z0-9]{7,20}"
+               title="帳號以英文開頭(要大寫)，不能有特殊符號及空白，長度7~20 個字">
+            <br><br>
+    <labe for="password">輸入密碼：</label>
+             <input  id="password"  type="text"  name="password"
+                    required
+                    pattern="[A-Za-z][A-Za-z0-9]{8,20}"
+                     title="密碼以英文開頭，不能有特殊符號及空白，長度 8~20 個字">
+     <br><br>
+
+     <label for="confirm">確認密碼：</label>
+      <input  id="confirm"  type="text"  name="confirm"
+                  required
+                  pattern="[A-Za-z][A-Za-z0-9]{8,20}"
+                  title="密碼以英文開頭，不能有特殊符號及空白，長度 8~20 個  字">
+                <small id="matchMsg" style="color:red;"></small>
+
+     <br><br>
+    <label>出生國家：</label>
+<select name="country" required>
+       <option value="">請選擇國家</option>
+       <option value="英國">英國</option>
+       <option value="美國">美國</option>
+      <option  value="日本">日本</option>
+       <option value="中國">中國</option>
+      <option  value="台灣">台灣</option>
+       <option value="韓國">韓國</option>
+ </select>
+<br><br>
+    <label>生日：</label><input type="date" name="birthday" required><br><br>
+    <label>手機：</label>
+          <input type="tel" name="phone" 
+                        required
+                        pattern="[0-9]{10}"
+                         title="手機號碼只允許數字輸入(台灣手機886+)，長度為10個">
+         <br><br>
+    <label>Email：</label>
+          <input type="email" name="email"  placeholder="範例：keep@gmail.com"
+                      required
+                      pattern="[A-za-z0-9+-_]+@gmail.com"
+                       title="只允許使用gmail，其他不允許" >
+         <br><br>
+    <button type="submit">註冊</button>
+  </form>
+  <p>已有帳號？<a href="login.html">去登入</a></p>
+
+ 
+
+  <script>
+  var pw = document.getElementById('password');
+  var cf = document.getElementById('confirm');
+  var msg = document.getElementById('matchMsg');
+
+  function checkPasswordMatch() {
+    if (cf.value === "") {
+      msg.textContent = "";
+      cf.setCustomValidity('');
+      return;
+    }
+
+    if (cf.value !== pw.value) {
+      msg.textContent = "❌ 密碼不一致";
+      msg.style.color = "red";
+      cf.setCustomValidity('密碼不一致');
+    } else {
+      msg.textContent = "✅ 密碼一致";
+      msg.style.color = "green";
+      cf.setCustomValidity('');
+    }
+  }
+
+  pw.addEventListener('input', checkPasswordMatch);
+  cf.addEventListener('input', checkPasswordMatch);
+
+ </script>
+
+</body>
+</html>

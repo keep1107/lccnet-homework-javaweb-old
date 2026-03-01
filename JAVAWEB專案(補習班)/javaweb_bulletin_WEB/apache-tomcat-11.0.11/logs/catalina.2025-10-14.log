@@ -1,0 +1,48 @@
+14-Oct-2025 16:33:39.699 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/11.0.11
+14-Oct-2025 16:33:39.704 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Sep 1 2025 10:24:44 UTC
+14-Oct-2025 16:33:39.704 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 11.0.11.0
+14-Oct-2025 16:33:39.705 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Windows 11
+14-Oct-2025 16:33:39.705 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            10.0
+14-Oct-2025 16:33:39.705 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          amd64
+14-Oct-2025 16:33:39.706 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             C:\Program Files\Java\jdk-21
+14-Oct-2025 16:33:39.706 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           21.0.8+12-LTS-250
+14-Oct-2025 16:33:39.707 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Oracle Corporation
+14-Oct-2025 16:33:39.707 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         C:\Homework_web\apache-tomcat-11.0.11
+14-Oct-2025 16:33:39.707 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         C:\Homework_web\apache-tomcat-11.0.11
+14-Oct-2025 16:33:39.716 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=C:\Homework_web\apache-tomcat-11.0.11\conf\logging.properties
+14-Oct-2025 16:33:39.716 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+14-Oct-2025 16:33:39.717 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djdk.tls.ephemeralDHKeySize=2048
+14-Oct-2025 16:33:39.717 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+14-Oct-2025 16:33:39.717 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang.reflect=ALL-UNNAMED
+14-Oct-2025 16:33:39.717 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+14-Oct-2025 16:33:39.717 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+14-Oct-2025 16:33:39.717 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+14-Oct-2025 16:33:39.718 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+14-Oct-2025 16:33:39.718 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --enable-native-access=ALL-UNNAMED
+14-Oct-2025 16:33:39.718 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=C:\Homework_web\apache-tomcat-11.0.11
+14-Oct-2025 16:33:39.718 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=C:\Homework_web\apache-tomcat-11.0.11
+14-Oct-2025 16:33:39.719 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=C:\Homework_web\apache-tomcat-11.0.11\temp
+14-Oct-2025 16:33:39.857 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent Loaded Apache Tomcat Native library [2.0.9] using APR version [1.7.6].
+14-Oct-2025 16:33:39.862 INFO [main] org.apache.catalina.core.AprLifecycleListener.initializeSSL OpenSSL successfully initialized [OpenSSL 3.5.0 8 Apr 2025]
+14-Oct-2025 16:33:40.101 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8080"]
+14-Oct-2025 16:33:40.126 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [588] milliseconds
+14-Oct-2025 16:33:40.187 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+14-Oct-2025 16:33:40.188 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/11.0.11]
+14-Oct-2025 16:33:40.197 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Homework_web\apache-tomcat-11.0.11\webapps\docs]
+14-Oct-2025 16:33:40.456 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Homework_web\apache-tomcat-11.0.11\webapps\docs] has finished in [259] ms
+14-Oct-2025 16:33:40.457 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Homework_web\apache-tomcat-11.0.11\webapps\examples]
+14-Oct-2025 16:33:41.302 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Homework_web\apache-tomcat-11.0.11\webapps\examples] has finished in [845] ms
+14-Oct-2025 16:33:41.304 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Homework_web\apache-tomcat-11.0.11\webapps\host-manager]
+14-Oct-2025 16:33:41.337 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Homework_web\apache-tomcat-11.0.11\webapps\host-manager] has finished in [33] ms
+14-Oct-2025 16:33:41.338 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Homework_web\apache-tomcat-11.0.11\webapps\manager]
+14-Oct-2025 16:33:41.365 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Homework_web\apache-tomcat-11.0.11\webapps\manager] has finished in [27] ms
+14-Oct-2025 16:33:41.366 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Homework_web\apache-tomcat-11.0.11\webapps\MessageBoard]
+14-Oct-2025 16:33:41.407 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Homework_web\apache-tomcat-11.0.11\webapps\MessageBoard] has finished in [41] ms
+14-Oct-2025 16:33:41.408 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Homework_web\apache-tomcat-11.0.11\webapps\ROOT]
+14-Oct-2025 16:33:41.429 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Homework_web\apache-tomcat-11.0.11\webapps\ROOT] has finished in [21] ms
+14-Oct-2025 16:33:41.434 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8080"]
+14-Oct-2025 16:33:41.462 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [1333] milliseconds
+14-Oct-2025 16:40:40.098 INFO [Thread-1] org.apache.coyote.AbstractProtocol.pause Pausing ProtocolHandler ["http-nio-8080"]
+14-Oct-2025 16:40:40.107 INFO [Thread-1] org.apache.catalina.core.StandardService.stopInternal Stopping service [Catalina]
+14-Oct-2025 16:40:40.129 INFO [Thread-1] org.apache.coyote.AbstractProtocol.stop Stopping ProtocolHandler ["http-nio-8080"]
+14-Oct-2025 16:40:40.148 INFO [Thread-1] org.apache.coyote.AbstractProtocol.destroy Destroying ProtocolHandler ["http-nio-8080"]

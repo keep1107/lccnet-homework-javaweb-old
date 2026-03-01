@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html  lang="zh-Hant">
+<head>
+       <meta charset="UTF-8">
+        <title>同好會首頁</title>
+         <link rel="stylesheet" href="style.css">
+               <style>
+                     body  {
+                           margin:0
+                            font-family: "Microsoft JhengHei" ,  sans-serif;
+                            }
+                             .sidebar {
+                                position: fixed; 
+                                top: 0;
+                                left: 0;
+                                height:100vh;
+                                width:200px;
+                                background-color:  #B0E0E6;
+                                color: white;
+                                padding-top: 20px;
+                                }
+                                .sidebar  h2  {
+                                    text-align:  center;
+                                    margin-bottom: 20px;
+                                 } 
+                                 .sidebar a {
+                                     display:  block;
+                                      color: black;
+                                      text-decoration: none;
+                                      padding: 12px 20px;
+                                      transition: background:0.3s;      
+                                  }
+                                  .sidebar a:hover {
+                                      background-color:  #34495e;
+                                  }
+                                  .content {
+                                    margin-left: 200px;
+                                    padding: 20px;   
+                                    height: 100vh;
+                                  }
+                                  iframe {
+                                     width:  100%;
+                                     height: 100%;
+                                     border: none;
+                                  }
+               </style>
+</head>
+<body>
+        <div class="sidebar">
+             <h2>功能選單</h2>
+              <a href="welcome" target="main">首頁</a>
+              <p><a href="master.html" target="main">MS登入</a>|<a href="master_logout" target="main">MS登出</a></p>
+              <a href="changemember" target="main">修改會員資料</a>
+               <a href="changepassword.html" target="main">修改會員密碼</a>
+              <a href="bulletin" target="main">佈告欄</a>
+              <a href="message" target="main">留言板</a>
+              <a href="logout">登出</a>
+            </div>
+             
+            <div class="content">
+                 <iframe name="main" src="welcome"></iframe>
+            </div>
+</body>
+</html>

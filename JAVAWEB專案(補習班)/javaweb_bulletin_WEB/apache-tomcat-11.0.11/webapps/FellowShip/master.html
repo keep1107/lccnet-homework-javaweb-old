@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+   <head>
+      <meta charset="UTF-8">
+      <title>版主登入</title>
+       <style>
+          body {
+               display:flex;
+                font-family:system-ui,Segoe UI,Arial;
+                justify-content:center;
+                align-items:center;
+                padding:100px;
+                color:#cc66ff;
+              }
+           label {
+                 display:block;
+                 margin:10px 0 6px;
+              }
+           .ioo   {
+                    text-align:center;
+               }
+            input {
+                  padding:8px;
+                  width:320px;
+                 max-width:90%;
+               }
+            .row {
+                  margin:10px 0;
+               }
+       </style>
+   </head>
+   <body>
+     <div>
+         <h2 class="ioo">版主登入</h2>
+          <form  action="master_login"  method="POST">
+               <label>版主帳號</label>
+               <input  type="text" name="masterUser" required>
+               <label>版主密碼</label>
+               <input type="password" name="masterPass" required>
+                <div class="row">
+                   <button type="submit">版主登入</button>
+                  </div>
+             </form>
+   </body>
+</html>
